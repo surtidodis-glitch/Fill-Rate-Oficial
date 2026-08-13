@@ -1,0 +1,1 @@
+export default function Section({title,children,className=""}:Readonly<{title:string;children:React.ReactNode;className?:string}>){return <section className={className}><h2 className="mb-3 text-sm font-semibold text-slate-200">{title}</h2>{children}</section>}

@@ -1,0 +1,1 @@
+export default function Card({children,className=""}:Readonly<{children:React.ReactNode;className?:string}>){return <div className={["rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[0_12px_40px_rgba(0,0,0,0.18)]",className].join(" ")}>{children}</div>}

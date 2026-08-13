@@ -1,0 +1,1 @@
+export default function Badge({children}:Readonly<{children:React.ReactNode}>){return <span className="inline-flex items-center rounded-full border border-indigo-400/20 bg-indigo-500/10 px-2.5 py-1 text-[11px] font-medium text-indigo-200">{children}</span>}
